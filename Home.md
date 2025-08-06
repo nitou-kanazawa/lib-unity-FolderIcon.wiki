@@ -1,8 +1,22 @@
-Welcome to the lib-unity-FolderIcon wiki!
 
 
 
-## 参考資料
+
+## 1. プロジェクトウインドウの表示
+
+#### 表示モード
+コンテキストメニューから以下を選択できる．
+- `One Column Layout`
+- `Two Column Layout`
+
+
+#### 
+
+
+## 2. 
+
+
+## 3. 参考資料
 
 #### ライブラリ
 - [Borod4r/unity3d-rainbow-folders](https://github.com/Borod4r/unity3d-rainbow-folders)
