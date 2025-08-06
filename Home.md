@@ -36,6 +36,9 @@
 
 ## 3. 参考資料
 
+#### ドキュメント
+- [Unity - Manual: The Project window](https://docs.unity3d.com/Manual/ProjectView.html)
+
 #### ライブラリ
 - [Borod4r/unity3d-rainbow-folders](https://github.com/Borod4r/unity3d-rainbow-folders)
 - [WooshiiDev/Unity-Folder-Icons](https://github.com/WooshiiDev/Unity-Folder-Icons)
